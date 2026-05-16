@@ -1,0 +1,10 @@
+{
+  "id": "vault-video-autoplay",
+  "name": "Vault Video Autoplay",
+  "version": "0.2.0",
+  "minAppVersion": "1.5.0",
+  "description": "Adds configurable autoplay, loop, muted, playsinline, and controls to rendered vault video embeds.",
+  "author": "Vault Agent",
+  "authorUrl": "",
+  "isDesktopOnly": false
+}

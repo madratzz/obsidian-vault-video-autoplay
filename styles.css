@@ -1,0 +1,6 @@
+.markdown-preview-view video.vault-video-autoplay,
+.markdown-rendered video.vault-video-autoplay {
+  display: block;
+  max-width: 100%;
+  height: auto;
+}
